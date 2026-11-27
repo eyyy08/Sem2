@@ -43,6 +43,8 @@ const aBool = true
 const anotherBool = false
 
 // Booleans are commonly ussed for if-else statements
+// 1: true
+// 0: false
 
 if(true){
     // do something

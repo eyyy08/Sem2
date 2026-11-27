@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      // Callbacks in Event Handlers
+      <button id="myButton">Click me!</button>;
+      const button = document.getElementById("myButton");
+
+      button.addEventListener("click", function handleClick() {
+        console.log("Button was clicked!");
+      });
+    </script>
+    <script type="module" src="main.js"></script>
+    <!-- want to run in html need to add type="module" -->
+  </body>
+</html>

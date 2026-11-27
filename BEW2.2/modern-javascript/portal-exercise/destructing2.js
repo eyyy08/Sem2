@@ -17,6 +17,7 @@ const book = {
 // - Use destructuring to create variables year and publisher from the publication object inside book.
 const { title, author, characters } = book;
 const { year, publisher } = book.publication;
+// easier way: const { title, author, characters , publication : { year, publisher } } = book
 
 console.log(title);
 console.log(author);

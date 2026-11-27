@@ -15,10 +15,11 @@ const student = {
 // - Use destructuring to create variables father and mother from the parents object inside student.
 const { id, name, courses } = student;
 const { father, mother } = student.parents;
-
+// eaiser way: const { id, name, courses, parents : { father, mother} } = student;
 console.log(id);
 console.log(name);
 console.log(father);
+console.log(mother);
 
 
 // 2. Spread Operator
