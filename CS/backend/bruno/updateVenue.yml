@@ -1,0 +1,25 @@
+info:
+  name: updateVenue
+  type: http
+  seq: 5
+
+http:
+  method: PUT
+  url: http://localhost:3001/venues/6b2d2030879dc0987e01632e
+  body:
+    type: json
+    data: |-
+      {
+        "name": "Venue name",
+        "address": "Venue address",
+        "city": "Venue City",
+        "capacity": 250
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
