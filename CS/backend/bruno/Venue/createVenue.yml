@@ -1,11 +1,11 @@
 info:
-  name: deleteVenue
+  name: createVenue
   type: http
-  seq: 6
+  seq: 4
 
 http:
-  method: DELETE
-  url: http://localhost:3001/venues/6b2d2030879dc0987e01632e
+  method: POST
+  url: http://localhost:3001/venues
   body:
     type: json
     data: |-
@@ -13,7 +13,7 @@ http:
         "name": "Venue name",
         "address": "Venue address",
         "city": "Venue City",
-        "capacity": 250
+        "capacity": 120
       }
   auth: inherit
 

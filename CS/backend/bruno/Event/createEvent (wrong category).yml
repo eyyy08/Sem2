@@ -1,0 +1,26 @@
+info:
+  name: createEvent (wrong category)
+  type: http
+  seq: 5
+
+http:
+  method: POST
+  url: http://localhost:3001/events
+  body:
+    type: json
+    data: |-
+      {
+        "title": "Example Event",
+        "category": "Arts",
+        "date": "2026-12-28",
+        "price": 10,
+        "venue": "6b31fda357c82f0a2e7d139b"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

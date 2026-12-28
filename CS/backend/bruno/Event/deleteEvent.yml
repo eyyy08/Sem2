@@ -1,0 +1,26 @@
+info:
+  name: deleteEvent
+  type: http
+  seq: 7
+
+http:
+  method: DELETE
+  url: http://localhost:3001/events/6b31fec44d5ff4fed962c3b4
+  body:
+    type: json
+    data: |-
+      {
+        "title": "Example Event",
+        "category": "Arts",
+        "date": "2026-12-28",
+        "price": 15,
+        "venue": "6b31fda357c82f0a2e7d139b"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

@@ -1,10 +1,10 @@
 info:
-  name: updateVenue
+  name: deleteVenue
   type: http
   seq: 5
 
 http:
-  method: PUT
+  method: DELETE
   url: http://localhost:3001/venues/6b2d2030879dc0987e01632e
   body:
     type: json
