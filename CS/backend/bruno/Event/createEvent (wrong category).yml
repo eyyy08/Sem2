@@ -11,7 +11,7 @@ http:
     data: |-
       {
         "title": "Example Event",
-        "category": "Arts",
+        "category": "Wrong Category",
         "date": "2026-12-28",
         "price": 10,
         "venue": "6b31fda357c82f0a2e7d139b"

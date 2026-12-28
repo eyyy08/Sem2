@@ -5,7 +5,7 @@ info:
 
 http:
   method: GET
-  url: http://localhost:3001/events
+  url: http://localhost:3001/events/6b31fda357c82f0a2e7d13a0
   auth: inherit
 
 settings:
