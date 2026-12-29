@@ -5,7 +5,7 @@ info:
 
 http:
   method: DELETE
-  url: http://localhost:3001/events/6b31fec44d5ff4fed962c3b4
+  url: http://localhost:3001/events/6b336108e2571fd6a1ca2d92
   body:
     type: json
     data: |-
@@ -14,9 +14,11 @@ http:
         "category": "Arts",
         "date": "2026-12-28",
         "price": 15,
-        "venue": "6b31fda357c82f0a2e7d139b"
+        "venue": "6b335c2166287dd232e20956"
       }
-  auth: inherit
+  auth:
+    type: bearer
+    token: "{{adminToken}}"
 
 settings:
   encodeUrl: true

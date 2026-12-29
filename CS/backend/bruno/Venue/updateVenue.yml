@@ -5,7 +5,7 @@ info:
 
 http:
   method: PUT
-  url: http://localhost:3001/venues/6b2d2030879dc0987e01632e
+  url: http://localhost:3001/venues/6b33620be2571fd6a1ca2d94
   body:
     type: json
     data: |-
@@ -15,7 +15,9 @@ http:
         "city": "Venue City",
         "capacity": 250
       }
-  auth: inherit
+  auth:
+    type: bearer
+    token: "{{adminToken}}"
 
 settings:
   encodeUrl: true

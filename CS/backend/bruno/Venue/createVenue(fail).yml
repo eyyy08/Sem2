@@ -14,7 +14,9 @@ http:
         "address": "Venue address fail",
         "city": "Venue City fail"
       }
-  auth: inherit
+  auth:
+    type: bearer
+    token: "{{adminToken}}"
 
 settings:
   encodeUrl: true

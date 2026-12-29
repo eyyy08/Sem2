@@ -5,7 +5,7 @@ info:
 
 http:
   method: GET
-  url: http://localhost:3001/venues/6b2d1bbf67b98bfdb556838e
+  url: http://localhost:3001/venues/6b335c2166287dd232e20956
   auth: inherit
 
 settings:

@@ -15,7 +15,9 @@ http:
         "city": "Venue City",
         "capacity": 120
       }
-  auth: inherit
+  auth:
+    type: bearer
+    token: "{{adminToken}}"
 
 settings:
   encodeUrl: true

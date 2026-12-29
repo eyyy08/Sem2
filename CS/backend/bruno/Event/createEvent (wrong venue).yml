@@ -16,7 +16,9 @@ http:
         "price": 10,
         "venue": "000000000000000000000000"
       }
-  auth: inherit
+  auth:
+    type: bearer
+    token: "{{adminToken}}"
 
 settings:
   encodeUrl: true

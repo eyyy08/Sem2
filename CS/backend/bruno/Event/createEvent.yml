@@ -14,9 +14,11 @@ http:
         "category": "Arts",
         "date": "2026-12-28",
         "price": 10,
-        "venue": "6b31fda357c82f0a2e7d139b"
+        "venue": "6b335c2166287dd232e20956"
       }
-  auth: inherit
+  auth:
+    type: bearer
+    token: "{{adminToken}}"
 
 settings:
   encodeUrl: true
