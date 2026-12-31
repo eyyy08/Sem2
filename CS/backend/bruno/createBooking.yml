@@ -10,7 +10,7 @@ http:
     type: json
     data: |-
       {
-        "event":"6b34a2c82ccb3a1f893d6f5f",
+        "event":"6b34a2c82ccb3a1f893d6f61",
         "tickets": 2
       }
   auth:
