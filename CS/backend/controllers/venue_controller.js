@@ -17,7 +17,7 @@ exports.getVenueById = async (req, res) => {
     }
     res.json(venue);
   } catch (error) {
-    res.status(500).json({ error: error.message });
+    res.status(400).json({ error: error.message });
   }
 };
 
@@ -53,6 +53,6 @@ exports.deleteVenue = async (req, res) => {
     }
     res.json({ message: "Venue deleted", venue });
   } catch (error) {
-    res.status(500).json({ error: error.message });
+    res.status(400).json({ error: error.message });
   }
 };

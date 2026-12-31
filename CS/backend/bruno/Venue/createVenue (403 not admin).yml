@@ -1,0 +1,27 @@
+info:
+  name: createVenue (403 not admin)
+  type: http
+  seq: 6
+
+http:
+  method: POST
+  url: http://localhost:3001/venues
+  body:
+    type: json
+    data: |-
+      {
+        "name": "Venue name",
+        "address": "Venue address",
+        "city": "Venue City",
+        "capacity": 120
+      }
+  auth:
+    type: bearer
+    token: "{{adminToken}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

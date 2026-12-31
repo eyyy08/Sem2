@@ -5,11 +5,7 @@ info:
 
 http:
   method: GET
-  url: http://localhost:3001/events?venue=6b34a2c82ccb3a1f893d6f5a
-  params:
-    - name: venue
-      value: 6b34a2c82ccb3a1f893d6f5a
-      type: query
+  url: http://localhost:3001/events
   auth: inherit
 
 settings:

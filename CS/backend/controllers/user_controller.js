@@ -29,5 +29,9 @@ exports.login = async (req, res) => {
 };
 
 exports.me = (req, res) => {
-  res.json(req.user);
+  try {
+    res.json(req.user);
+  } catch (error) {
+    res.status(400).json({ error: error.message });
+  }
 };

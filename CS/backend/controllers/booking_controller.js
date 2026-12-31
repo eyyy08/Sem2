@@ -29,7 +29,7 @@ exports.getBookingById = async (req, res) => {
     }
     res.json(booking);
   } catch (error) {
-    res.status(500).json({ error: error.message });
+    res.status(400).json({ error: error.message });
   }
 };
 
@@ -80,6 +80,6 @@ exports.deleteBooking = async (req, res) => {
     await booking.deleteOne();
     res.json({ message: "Booking deleted", booking });
   } catch (error) {
-    res.status(500).json({ error: error.message });
+    res.status(400).json({ error: error.message });
   }
 };

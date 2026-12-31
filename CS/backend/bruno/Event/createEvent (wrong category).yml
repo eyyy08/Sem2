@@ -14,7 +14,7 @@ http:
         "category": "Wrong Category",
         "date": "2026-12-28",
         "price": 10,
-        "venue": "6b335c2166287dd232e20956"
+        "venue": "6b34a2c82ccb3a1f893d6f5a"
       }
   auth:
     type: bearer

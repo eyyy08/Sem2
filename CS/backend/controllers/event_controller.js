@@ -15,7 +15,7 @@ exports.allEvents = async (req, res) => {
     const events = await Event.find(requestQuery).populate("venue");
     res.json(events);
   } catch (error) {
-    res.status(500).json({ error: error.message });
+    res.status(400).json({ error: error.message });
   }
 };
 
@@ -27,7 +27,7 @@ exports.getEventById = async (req, res) => {
     }
     res.json(event);
   } catch (error) {
-    res.status(500).json({ error: error.message });
+    res.status(400).json({ error: error.message });
   }
 };
 
@@ -73,6 +73,6 @@ exports.deleteEvent = async (req, res) => {
     }
     res.json({ message: "Event deleted", event });
   } catch (error) {
-    res.status(500).json({ error: error.message });
+    res.status(400).json({ error: error.message });
   }
 };

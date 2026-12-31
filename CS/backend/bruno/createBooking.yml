@@ -1,0 +1,25 @@
+info:
+  name: createBooking
+  type: http
+  seq: 9
+
+http:
+  method: POST
+  url: http://localhost:3001/bookings
+  body:
+    type: json
+    data: |-
+      {
+        "event":"6b34a2c82ccb3a1f893d6f5f",
+        "tickets": 2
+      }
+  auth:
+    type: bearer
+    token: "{{userToken}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
